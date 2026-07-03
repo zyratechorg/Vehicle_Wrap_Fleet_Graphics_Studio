@@ -24,7 +24,15 @@
   <header class="header sticky" id="header" style="background: var(--bg-header); border-bottom: 1px solid var(--border-color);">
     <div class="container header-container">
       <a href="index.html" class="logo">
-        <div class="logo-icon">V</div>
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.4-1.7-1-2.2L18.3 9.4c-.4-.5-1-1-1.6-1.1L12 8c-3.1 0-6 1.4-7.8 3.7L3 13.5v3.5c0 .6.4 1 1 1h2"/>
+            <circle cx="7" cy="17" r="2"/>
+            <circle cx="17" cy="17" r="2"/>
+            <path d="M9 17h6"/>
+            <path d="M14 12h5"/>
+          </svg>
+        </div>
         <div class="logo-text">Velocibrand<span>.</span></div>
       </a>
       <nav class="nav" id="nav-menu">
@@ -37,12 +45,13 @@
         </div>
         <a href="index.html" class="nav-link mobile-only" id="nav-home1-mob">Home 1</a>
         <a href="index2.html" class="nav-link mobile-only" id="nav-home2-mob">Home 2</a>
-        <a href="about.html" class="nav-link active" id="nav-about">About Us</a>
+        <a href="about.html" class="nav-link active" id="nav-about">About</a>
         <a href="services.html" class="nav-link" id="nav-services">Services</a>
         <a href="portfolio.html" class="nav-link" id="nav-portfolio">Portfolio</a>
         <a href="fleet-solutions.html" class="nav-link" id="nav-fleet">Fleet Solutions</a>
         <a href="process.html" class="nav-link" id="nav-process">Process</a>
         <a href="contact.html" class="nav-link" id="nav-contact">Contact</a>
+        <a href="login.html" class="btn btn-primary mobile-only" style="width: 100%; margin-top: 1rem; justify-content: center;">Login</a>
         <a href="signup.html" class="btn btn-primary mobile-only" style="width: 100%; margin-top: 1rem; justify-content: center;">Sign Up</a>
       </nav>
       <div class="header-actions">
@@ -53,7 +62,10 @@
           <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
           <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
         </button>
-        <a href="signup.html" class="btn btn-primary desktop-only" style="padding: 0.6rem 1.25rem; font-size: 0.9rem;">Sign Up</a>
+        <a href="login.html" class="btn btn-primary desktop-only"
+          style="padding: 0.6rem 1.25rem; font-size: 0.9rem; margin-right: 0.5rem;">Login</a>
+        <a href="signup.html" class="btn btn-primary desktop-only"
+          style="padding: 0.6rem 1.25rem; font-size: 0.9rem;">Sign Up</a>
         <button class="hamburger" id="hamburger" aria-label="Toggle Navigation">
           <span class="hamburger-line"></span>
           <span class="hamburger-line"></span>
@@ -113,7 +125,10 @@
         <!-- Card 1 -->
         <div class="premium-card" style="padding: 2.25rem;">
           <div style="width: 48px; height: 48px; border-radius: 8px; background: rgba(14, 165, 233, 0.1); color: var(--accent); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="8" r="7"></circle>
+              <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+            </svg>
           </div>
           <h3 class="card-title" style="min-height: auto; margin-bottom: 0.75rem;">Premium Warranties</h3>
           <p class="card-desc">As certified installers, we offer material warranties that guarantee wraps against fading, peeling, and lifting for up to 7 years.</p>
@@ -121,7 +136,9 @@
         <!-- Card 2 -->
         <div class="premium-card" style="padding: 2.25rem;">
           <div style="width: 48px; height: 48px; border-radius: 8px; background: rgba(14, 165, 233, 0.1); color: var(--accent); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
           </div>
           <h3 class="card-title" style="min-height: auto; margin-bottom: 0.75rem;">Reduced Downtime</h3>
           <p class="card-desc">Our high-capacity detailing facility and streamlined installation processes get your commercial assets back on the road rapidly.</p>
@@ -129,7 +146,11 @@
         <!-- Card 3 -->
         <div class="premium-card" style="padding: 2.25rem;">
           <div style="width: 48px; height: 48px; border-radius: 8px; background: rgba(14, 165, 233, 0.1); color: var(--accent); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <circle cx="12" cy="12" r="6"></circle>
+              <circle cx="12" cy="12" r="2"></circle>
+            </svg>
           </div>
           <h3 class="card-title" style="min-height: auto; margin-bottom: 0.75rem;">Design Precision</h3>
           <p class="card-desc">We use accurate 3D vehicle template models to construct designs, eliminating layout errors and visual distortion during wraps.</p>
@@ -218,7 +239,15 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="logo">
-            <div class="logo-icon">V</div>
+            <div class="logo-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.4-1.7-1-2.2L18.3 9.4c-.4-.5-1-1-1.6-1.1L12 8c-3.1 0-6 1.4-7.8 3.7L3 13.5v3.5c0 .6.4 1 1 1h2"/>
+                <circle cx="7" cy="17" r="2"/>
+                <circle cx="17" cy="17" r="2"/>
+                <path d="M9 17h6"/>
+                <path d="M14 12h5"/>
+              </svg>
+            </div>
             <div class="logo-text" style="color: #FFFFFF;">Velocibrand<span>.</span></div>
           </a>
           <p class="footer-desc">High-impact fleet graphics and vehicle wrap designs that transform transportation assets into mobile marketing billboards.</p>
@@ -240,7 +269,7 @@
         <div>
           <h4 class="footer-title">Company</h4>
           <ul class="footer-links">
-            <li><a href="about.html" class="footer-link">About Us</a></li>
+            <li><a href="about.html" class="footer-link">About</a></li>
             <li><a href="process.html" class="footer-link">Design Process</a></li>
             <li><a href="testimonials.html" class="footer-link">Testimonials</a></li>
             <li><a href="faq.html" class="footer-link">FAQs</a></li>

@@ -113,8 +113,15 @@ function initMobileMenu() {
           toggleWrapper.style.justifyContent = 'center';
           toggleWrapper.style.marginTop = '1rem';
           toggleWrapper.style.paddingTop = '1rem';
+          toggleWrapper.style.marginBottom = '1rem';
           toggleWrapper.style.borderTop = '1px solid var(--border-color)';
-          navMenu.appendChild(toggleWrapper);
+          
+          const mobileLogin = navMenu.querySelector('a[href="login.html"].mobile-only');
+          if (mobileLogin) {
+            navMenu.insertBefore(toggleWrapper, mobileLogin);
+          } else {
+            navMenu.appendChild(toggleWrapper);
+          }
         }
         toggleWrapper.appendChild(rtlToggle);
         toggleWrapper.appendChild(themeToggle);

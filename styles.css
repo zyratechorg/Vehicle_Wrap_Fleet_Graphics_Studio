@@ -355,9 +355,9 @@ body.dark-mode .badge {
 
 /* Theme Toggle */
 .theme-toggle {
-  background: none;
+  background: var(--accent);
   border: none;
-  color: var(--text-main) !important;
+  color: #FFFFFF !important;
   cursor: pointer;
   font-size: 1.25rem;
   width: 40px;
@@ -366,11 +366,12 @@ body.dark-mode .badge {
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: background var(--transition-fast);
+  transition: all var(--transition-fast);
 }
 
 .theme-toggle:hover {
-  background: rgba(14, 165, 233, 0.1);
+  background: var(--primary);
+  transform: translateY(-2px);
 }
 
 .theme-toggle .sun-icon {

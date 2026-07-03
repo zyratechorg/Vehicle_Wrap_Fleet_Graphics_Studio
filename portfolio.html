@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -29,7 +29,17 @@
     style="background: var(--bg-header); border-bottom: 1px solid var(--border-color);">
     <div class="container header-container">
       <a href="index.html" class="logo">
-        <div class="logo-icon">V</div>
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.4-1.7-1-2.2L18.3 9.4c-.4-.5-1-1-1.6-1.1L12 8c-3.1 0-6 1.4-7.8 3.7L3 13.5v3.5c0 .6.4 1 1 1h2" />
+            <circle cx="7" cy="17" r="2" />
+            <circle cx="17" cy="17" r="2" />
+            <path d="M9 17h6" />
+            <path d="M14 12h5" />
+          </svg>
+        </div>
         <div class="logo-text">Velocibrand<span>.</span></div>
       </a>
       <nav class="nav" id="nav-menu">
@@ -45,12 +55,14 @@
         </div>
         <a href="index.html" class="nav-link mobile-only" id="nav-home1-mob">Home 1</a>
         <a href="index2.html" class="nav-link mobile-only" id="nav-home2-mob">Home 2</a>
-        <a href="about.html" class="nav-link" id="nav-about">About Us</a>
+        <a href="about.html" class="nav-link" id="nav-about">About</a>
         <a href="services.html" class="nav-link" id="nav-services">Services</a>
         <a href="portfolio.html" class="nav-link active" id="nav-portfolio">Portfolio</a>
         <a href="fleet-solutions.html" class="nav-link" id="nav-fleet">Fleet Solutions</a>
         <a href="process.html" class="nav-link" id="nav-process">Process</a>
         <a href="contact.html" class="nav-link" id="nav-contact">Contact</a>
+        <a href="login.html" class="btn btn-primary mobile-only"
+          style="width: 100%; margin-top: 1rem; justify-content: center;">Login</a>
         <a href="signup.html" class="btn btn-primary mobile-only"
           style="width: 100%; margin-top: 1rem; justify-content: center;">Sign Up</a>
       </nav>
@@ -77,6 +89,8 @@
             <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
           </svg>
         </button>
+        <a href="login.html" class="btn btn-primary desktop-only"
+          style="padding: 0.6rem 1.25rem; font-size: 0.9rem; margin-right: 0.5rem;">Login</a>
         <a href="signup.html" class="btn btn-primary desktop-only"
           style="padding: 0.6rem 1.25rem; font-size: 0.9rem;">Sign Up</a>
         <button class="hamburger" id="hamburger" aria-label="Toggle Navigation">
@@ -115,29 +129,40 @@
     <div class="container">
       <div class="section-header">
         <span class="badge">Featured Transformation</span>
-        <h2>High-Impact Cargo Van Wrap</h2>
+        <h2 class="section-title">High-Impact Cargo Van Wrap</h2>
         <p class="section-subtitle">Slide to compare a basic factory delivery van with our finished product containing
           geometric cyan business visuals.</p>
       </div>
 
-      <div class="comparison-slider-wrapper" style="max-width: 900px; margin: 0 auto;">
-        <div class="comparison-slider">
-          <div class="slider-img slider-before">
-            <img src="images/before_van.png" alt="A basic white cargo transit van before graphic installation">
-            <span class="slider-label slider-label-before">Standard Van</span>
-          </div>
-          <div class="slider-img slider-after">
-            <img src="images/after_van.png"
-              alt="A cargo transit van after custom cyan graphic wrapping has been applied">
-            <span class="slider-label slider-label-after">Branded Van</span>
-          </div>
-          <div class="slider-handle">
-            <div class="slider-handle-button">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <polyline points="8 18 2 12 8 6"></polyline>
-                <polyline points="16 6 22 12 16 18"></polyline>
-              </svg>
-            </div>
+      <div class="image-comparison" id="featured-comparison"
+        style="position: relative; width: 100%; max-width: 1000px; margin: 0 auto; border-radius: var(--radius-lg); overflow: hidden; box-shadow: 0 12px 32px rgba(0,0,0,0.15); height: 600px;">
+
+        <!-- After Image (Base) -->
+        <img src="images/after_van.png" alt="After: Branded Van"
+          style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+        <div
+          style="position: absolute; bottom: 1rem; right: 1rem; background: rgba(0,0,0,0.7); color: #fff; padding: 0.25rem 0.75rem; border-radius: 4px; font-size: 0.85rem; font-weight: 500;">
+          After: Branded Van</div>
+
+        <!-- Before Image (Clipped) -->
+        <div class="comparison-overlay" id="comparison-overlay"
+          style="position: absolute; top: 0; left: 0; width: 50%; height: 100%; overflow: hidden;">
+          <img src="images/before_van.png" alt="Before: Standard Van"
+            style="position: absolute; top: 0; left: 0; width: 1000px; height: 100%; object-fit: cover;">
+          <div
+            style="position: absolute; bottom: 1rem; left: 1rem; background: rgba(0,0,0,0.7); color: #fff; padding: 0.25rem 0.75rem; border-radius: 4px; font-size: 0.85rem; font-weight: 500;">
+            Before: Standard Van</div>
+        </div>
+
+        <!-- Slider Handle -->
+        <div class="comparison-slider" id="comparison-slider"
+          style="position: absolute; top: 0; left: 50%; width: 4px; height: 100%; background: #fff; cursor: ew-resize; transform: translateX(-50%);">
+          <div
+            style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 44px; height: 44px; background: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 10px rgba(0,0,0,0.3);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2">
+              <polyline points="8 18 2 12 8 6"></polyline>
+              <polyline points="16 6 22 12 16 18"></polyline>
+            </svg>
           </div>
         </div>
       </div>
@@ -261,34 +286,69 @@
         <p class="section-subtitle">Our commitment to craft and consistency has been recognized by the graphics and
           fleet branding industry's most prestigious organizations.</p>
       </div>
-      <div class="stack-on-mobile stack-4-to-2" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem;">
+      <div class="stack-on-mobile stack-4-to-2"
+        style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem;">
         <div class="premium-card" style="padding: 2.25rem; text-align: center;">
-          <div style="font-size: 3rem; margin-bottom: 1rem;">🏆</div>
+          <div style="margin-bottom: 1rem; color: var(--accent);">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+              <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+              <path d="M4 22h16" />
+              <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+              <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+              <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+            </svg>
+          </div>
           <h3 style="font-size: 1.1rem; font-weight: 560; margin-bottom: 0.5rem; color: var(--accent);">PDAA Master
             Installer</h3>
           <p style="font-size: 0.85rem; color: var(--text-muted);">Professional Decal & Sign Association certified
-            master-level installation recognition — awarded 2019, 2022, 2024.</p>
+            master-level installation recognition â€” awarded 2019, 2022, 2024.</p>
         </div>
         <div class="premium-card" style="padding: 2.25rem; text-align: center;">
-          <div style="font-size: 3rem; margin-bottom: 1rem;">🥇</div>
+          <div style="margin-bottom: 1rem; color: var(--accent);">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15" />
+              <path d="M11 12 5.12 2.2" />
+              <path d="m13 12 5.88-9.8" />
+              <path d="M8 7h8" />
+              <circle cx="12" cy="17" r="5" />
+              <polyline points="12 18 12 14.5 11 15" />
+            </svg>
+          </div>
           <h3 style="font-size: 1.1rem; font-weight: 560; margin-bottom: 0.5rem; color: var(--accent);">SGIA Gold Award
           </h3>
           <p style="font-size: 0.85rem; color: var(--text-muted);">Specialty Graphic Imaging Association Excellence in
-            Vehicle Graphics Gold Award — Fleet Category 2023.</p>
+            Vehicle Graphics Gold Award â€” Fleet Category 2023.</p>
         </div>
         <div class="premium-card" style="padding: 2.25rem; text-align: center;">
-          <div style="font-size: 3rem; margin-bottom: 1rem;">⭐</div>
+          <div style="margin-bottom: 1rem; color: var(--accent);">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
           <h3 style="font-size: 1.1rem; font-weight: 560; margin-bottom: 0.5rem; color: var(--accent);">3M Preferred
             Converter</h3>
           <p style="font-size: 0.85rem; color: var(--text-muted);">Official 3M Preferred Converter Program member,
             verifying precision vinyl handling and quality installation standards.</p>
         </div>
         <div class="premium-card" style="padding: 2.25rem; text-align: center;">
-          <div style="font-size: 3rem; margin-bottom: 1rem;">🎯</div>
+          <div style="margin-bottom: 1rem; color: var(--accent);">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <circle cx="12" cy="12" r="6" />
+              <circle cx="12" cy="12" r="2" />
+            </svg>
+          </div>
           <h3 style="font-size: 1.1rem; font-weight: 560; margin-bottom: 0.5rem; color: var(--accent);">Top Fleet
             Branding Studio</h3>
           <p style="font-size: 0.85rem; color: var(--text-muted);">Named Top 10 Fleet Graphics Studio in North America
-            by Fleetowner Magazine — consecutive years 2022–2025.</p>
+            by Fleetowner Magazine â€” consecutive years 2022â€“2025.</p>
         </div>
       </div>
     </div>
@@ -381,7 +441,17 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="logo">
-            <div class="logo-icon">V</div>
+            <div class="logo-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.4-1.7-1-2.2L18.3 9.4c-.4-.5-1-1-1.6-1.1L12 8c-3.1 0-6 1.4-7.8 3.7L3 13.5v3.5c0 .6.4 1 1 1h2" />
+                <circle cx="7" cy="17" r="2" />
+                <circle cx="17" cy="17" r="2" />
+                <path d="M9 17h6" />
+                <path d="M14 12h5" />
+              </svg>
+            </div>
             <div class="logo-text" style="color: #FFFFFF;">Velocibrand<span>.</span></div>
           </a>
           <p class="footer-desc">High-impact fleet graphics and vehicle wrap designs that transform transportation
@@ -422,7 +492,7 @@
         <div>
           <h4 class="footer-title">Company</h4>
           <ul class="footer-links">
-            <li><a href="about.html" class="footer-link">About Us</a></li>
+            <li><a href="about.html" class="footer-link">About</a></li>
             <li><a href="process.html" class="footer-link">Design Process</a></li>
             <li><a href="testimonials.html" class="footer-link">Testimonials</a></li>
             <li><a href="faq.html" class="footer-link">FAQs</a></li>

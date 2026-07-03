@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -24,12 +24,22 @@
 
 <body>
 
-  <!-- HEADER — sits above hero, never overlapping -->
+  <!-- HEADER â€” sits above hero, never overlapping -->
   <header class="header sticky" id="header"
     style="background: var(--bg-header); border-bottom: 1px solid rgba(255,255,255,0.12);">
     <div class="container header-container">
       <a href="index.html" class="logo">
-        <div class="logo-icon">V</div>
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.4-1.7-1-2.2L18.3 9.4c-.4-.5-1-1-1.6-1.1L12 8c-3.1 0-6 1.4-7.8 3.7L3 13.5v3.5c0 .6.4 1 1 1h2" />
+            <circle cx="7" cy="17" r="2" />
+            <circle cx="17" cy="17" r="2" />
+            <path d="M9 17h6" />
+            <path d="M14 12h5" />
+          </svg>
+        </div>
         <div class="logo-text">Velocibrand<span>.</span></div>
       </a>
       <nav class="nav" id="nav-menu">
@@ -47,12 +57,14 @@
         <a href="index.html" class="nav-link mobile-only" id="nav-home1-mob">Home 1</a>
         <a href="index2.html" class="nav-link mobile-only active" id="nav-home2-mob" style="color: var(--accent);">Home
           2</a>
-        <a href="about.html" class="nav-link" id="nav-about">About Us</a>
+        <a href="about.html" class="nav-link" id="nav-about">About</a>
         <a href="services.html" class="nav-link" id="nav-services">Services</a>
         <a href="portfolio.html" class="nav-link" id="nav-portfolio">Portfolio</a>
         <a href="fleet-solutions.html" class="nav-link" id="nav-fleet">Fleet Solutions</a>
         <a href="process.html" class="nav-link" id="nav-process">Process</a>
         <a href="contact.html" class="nav-link" id="nav-contact">Contact</a>
+        <a href="login.html" class="btn btn-primary mobile-only"
+          style="width: 100%; margin-top: 1rem; justify-content: center;">Login</a>
         <a href="signup.html" class="btn btn-primary mobile-only"
           style="width: 100%; margin-top: 1rem; justify-content: center;">Sign Up</a>
       </nav>
@@ -77,6 +89,8 @@
             <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
           </svg>
         </button>
+        <a href="login.html" class="btn btn-primary desktop-only"
+          style="padding: 0.6rem 1.25rem; font-size: 0.9rem; margin-right: 0.5rem;">Login</a>
         <a href="signup.html" class="btn btn-primary desktop-only"
           style="padding: 0.6rem 1.25rem; font-size: 0.9rem;">Sign Up</a>
         <button class="hamburger" id="hamburger" aria-label="Toggle Navigation">
@@ -394,12 +408,19 @@
           <div
             style="width: 80px; height: 80px; background: rgba(29,140,235,0.08); border: 2px solid rgba(29,140,235,0.2); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem auto;">
             <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
-              <path d="M12 2L2 7l10 5 10-5-10-5z" />
-              <path d="M2 17l10 5 10-5" />
-              <path d="M2 12l10 5 10-5" />
+              <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+              <rect x="9" y="9" width="6" height="6"></rect>
+              <line x1="9" y1="1" x2="9" y2="4"></line>
+              <line x1="15" y1="1" x2="15" y2="4"></line>
+              <line x1="9" y1="20" x2="9" y2="23"></line>
+              <line x1="15" y1="20" x2="15" y2="23"></line>
+              <line x1="20" y1="9" x2="23" y2="9"></line>
+              <line x1="20" y1="14" x2="23" y2="14"></line>
+              <line x1="1" y1="9" x2="4" y2="9"></line>
+              <line x1="1" y1="14" x2="4" y2="14"></line>
             </svg>
           </div>
-          <h3 style="font-size: 1.2rem; font-weight: 560; margin-bottom: 0.75rem; color: var(--accent);">3M Controltac™
+          <h3 style="font-size: 1.2rem; font-weight: 560; margin-bottom: 0.75rem; color: var(--accent);">3M Controltacâ„¢
             IJ180</h3>
           <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.7;">Pressure-activated repositionable
             adhesive. Bubble-free application on complex cab contours. 7-year outdoor rated cast film, OEM approved.</p>
@@ -408,8 +429,7 @@
           <div
             style="width: 80px; height: 80px; background: rgba(29,140,235,0.08); border: 2px solid rgba(29,140,235,0.2); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem auto;">
             <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
-              <circle cx="12" cy="12" r="10" />
-              <polyline points="12 6 12 12 16 14" />
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
             </svg>
           </div>
           <h3 style="font-size: 1.2rem; font-weight: 560; margin-bottom: 0.75rem; color: var(--accent);">Avery Dennison
@@ -421,9 +441,9 @@
           <div
             style="width: 80px; height: 80px; background: rgba(29,140,235,0.08); border: 2px solid rgba(29,140,235,0.2); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem auto;">
             <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
-              <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
-              <line x1="8" y1="21" x2="16" y2="21" />
-              <line x1="12" y1="17" x2="12" y2="21" />
+              <path d="M6 9V2h12v7" />
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+              <rect x="6" y="14" width="12" height="8" />
             </svg>
           </div>
           <h3 style="font-size: 1.2rem; font-weight: 560; margin-bottom: 0.75rem; color: var(--accent);">HP Latex Print
@@ -485,11 +505,11 @@
             "Velocibrand wrapped our 28 dry-van trailers in 6 days flat. The color consistency between the first and
             last trailer is identical. Our brand visibility on the I-75 corridor has increased dramatically."</p>
           <div style="display: flex; align-items: center; gap: 1rem; margin-top: auto;">
-            <img src="https://ui-avatars.com/api/?name=Robert+Caulfield&background=0D8ABC&color=fff&rounded=true"
-              alt="Robert Caulfield" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop"
+              alt="Michael Chen" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">
             <div style="display: flex; align-items: baseline; gap: 0.5rem; flex-wrap: wrap;">
-              <h4 style="font-size: 1rem; font-weight: 550; color: #FFFFFF;">Robert Caulfield</h4>
-              <p style="font-size: 0.85rem; color: rgba(255,255,255,0.55);">Director, Caulfield Solutions</p>
+              <h4 style="font-size: 1rem; font-weight: 550; color: #FFFFFF;">Michael Chen</h4>
+              <p style="font-size: 0.85rem; color: rgba(255,255,255,0.55);">VP of Fleet Operations</p>
             </div>
           </div>
         </div>
@@ -527,11 +547,11 @@
             "I run a food truck at farmers markets every weekend. Since Velocibrand wrapped my truck with their bold
             full-coverage design, my sales per event have gone up by 35%. It's my best marketing investment."</p>
           <div style="display: flex; align-items: center; gap: 1rem; margin-top: auto;">
-            <img src="https://ui-avatars.com/api/?name=Amara+Osei&background=0D8ABC&color=fff&rounded=true"
-              alt="Amara Osei" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&h=100&fit=crop"
+              alt="Jessica Rossi" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">
             <div style="display: flex; align-items: baseline; gap: 0.5rem; flex-wrap: wrap;">
-              <h4 style="font-size: 1rem; font-weight: 550; color: #FFFFFF;">Amara Osei</h4>
-              <p style="font-size: 0.85rem; color: rgba(255,255,255,0.55);">Owner, Golden Spice Food Co.</p>
+              <h4 style="font-size: 1rem; font-weight: 550; color: #FFFFFF;">Jessica Rossi</h4>
+              <p style="font-size: 0.85rem; color: rgba(255,255,255,0.55);">Owner, Rossi Fresh Catering</p>
             </div>
           </div>
         </div>
@@ -567,12 +587,12 @@
           <p
             style="font-style: italic; color: rgba(255,255,255,0.85); margin-bottom: 1.75rem; font-size: 0.95rem; line-height: 1.8;">
             "My sleeper cab wrap turned heads at every truck stop from Detroit to Dallas. The 3M film quality is
-            outstanding — 3 years in and it still looks like day one. Velocibrand is the real deal."</p>
+            outstanding â€” 3 years in and it still looks like day one. Velocibrand is the real deal."</p>
           <div style="display: flex; align-items: center; gap: 1rem; margin-top: auto;">
-            <img src="https://ui-avatars.com/api/?name=Tony+Vásquez&background=0D8ABC&color=fff&rounded=true"
-              alt="Tony Vásquez" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop"
+              alt="Tony VÃ¡squez" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">
             <div style="display: flex; align-items: baseline; gap: 0.5rem; flex-wrap: wrap;">
-              <h4 style="font-size: 1rem; font-weight: 550; color: #FFFFFF;">Tony Vásquez</h4>
+              <h4 style="font-size: 1rem; font-weight: 550; color: #FFFFFF;">Tony VÃ¡squez</h4>
               <p style="font-size: 0.85rem; color: rgba(255,255,255,0.55);">Owner-Operator, TLV Express</p>
             </div>
           </div>
@@ -591,7 +611,17 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="logo">
-            <div class="logo-icon">V</div>
+            <div class="logo-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.4-1.7-1-2.2L18.3 9.4c-.4-.5-1-1-1.6-1.1L12 8c-3.1 0-6 1.4-7.8 3.7L3 13.5v3.5c0 .6.4 1 1 1h2" />
+                <circle cx="7" cy="17" r="2" />
+                <circle cx="17" cy="17" r="2" />
+                <path d="M9 17h6" />
+                <path d="M14 12h5" />
+              </svg>
+            </div>
             <div class="logo-text" style="color: #FFFFFF;">Velocibrand<span>.</span></div>
           </a>
           <p class="footer-desc">High-impact fleet graphics and vehicle wrap designs that transform transportation
@@ -632,7 +662,7 @@
         <div>
           <h4 class="footer-title">Company</h4>
           <ul class="footer-links">
-            <li><a href="about.html" class="footer-link">About Us</a></li>
+            <li><a href="about.html" class="footer-link">About</a></li>
             <li><a href="process.html" class="footer-link">Design Process</a></li>
             <li><a href="testimonials.html" class="footer-link">Testimonials</a></li>
             <li><a href="faq.html" class="footer-link">FAQs</a></li>

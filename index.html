@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -24,12 +24,22 @@
 
 <body>
 
-  <!-- HEADER — sits above hero, never overlapping -->
+  <!-- HEADER â€” sits above hero, never overlapping -->
   <header class="header sticky" id="header"
     style="background: var(--bg-header); border-bottom: 1px solid rgba(255,255,255,0.12);">
     <div class="container header-container">
       <a href="index.html" class="logo">
-        <div class="logo-icon">V</div>
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.4-1.7-1-2.2L18.3 9.4c-.4-.5-1-1-1.6-1.1L12 8c-3.1 0-6 1.4-7.8 3.7L3 13.5v3.5c0 .6.4 1 1 1h2" />
+            <circle cx="7" cy="17" r="2" />
+            <circle cx="17" cy="17" r="2" />
+            <path d="M9 17h6" />
+            <path d="M14 12h5" />
+          </svg>
+        </div>
         <div class="logo-text">Velocibrand<span>.</span></div>
       </a>
       <nav class="nav" id="nav-menu">
@@ -47,12 +57,14 @@
         <a href="index.html" class="nav-link mobile-only active" id="nav-home1-mob" style="color: var(--accent);">Home
           1</a>
         <a href="index2.html" class="nav-link mobile-only" id="nav-home2-mob">Home 2</a>
-        <a href="about.html" class="nav-link" id="nav-about">About Us</a>
+        <a href="about.html" class="nav-link" id="nav-about">About</a>
         <a href="services.html" class="nav-link" id="nav-services">Services</a>
         <a href="portfolio.html" class="nav-link" id="nav-portfolio">Portfolio</a>
         <a href="fleet-solutions.html" class="nav-link" id="nav-fleet">Fleet Solutions</a>
         <a href="process.html" class="nav-link" id="nav-process">Process</a>
         <a href="contact.html" class="nav-link" id="nav-contact">Contact</a>
+        <a href="login.html" class="btn btn-primary mobile-only"
+          style="width: 100%; margin-top: 1rem; justify-content: center;">Login</a>
         <a href="signup.html" class="btn btn-primary mobile-only"
           style="width: 100%; margin-top: 1rem; justify-content: center;">Sign Up</a>
       </nav>
@@ -77,6 +89,8 @@
             <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
           </svg>
         </button>
+        <a href="login.html" class="btn btn-primary desktop-only"
+          style="padding: 0.6rem 1.25rem; font-size: 0.9rem; margin-right: 0.5rem;">Login</a>
         <a href="signup.html" class="btn btn-primary desktop-only"
           style="padding: 0.6rem 1.25rem; font-size: 0.9rem;">Sign Up</a>
         <button class="hamburger" id="hamburger" aria-label="Toggle Navigation">
@@ -119,7 +133,7 @@
     </div>
   </section>
 
-  <!-- STATISTICS SECTION — clearly below hero, no overlap -->
+  <!-- STATISTICS SECTION â€” clearly below hero, no overlap -->
   <section class="stats" id="stats" style="margin-top: 0; box-shadow: none; border-radius: 0;">
     <div class="container">
       <div class="stats-grid">
@@ -326,12 +340,12 @@
             wrapped our entire delivery fleet of 45 transit vans. The visual consistency is exceptional, and our inbound
             inquiries increased by 28% within three months of rollout."</p>
           <div style="display: flex; align-items: center; gap: 1rem; margin-top: auto;">
-            <img src="https://ui-avatars.com/api/?name=Marcus+Sterling&background=0D8ABC&color=fff&rounded=true"
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&h=100&fit=crop"
               alt="Marcus Sterling" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">
             <div>
               <h4 style="font-size: 1rem; font-weight: 550;">Marcus Sterling</h4>
-              <p style="font-size: 0.85rem; color: var(--text-muted); font-weight: 400;">VP of Logistics, Sterling Food
-                Distributors</p>
+              <p style="font-size: 0.85rem; color: var(--text-muted); font-weight: 400; white-space: nowrap;">VP of
+                Logistics</p>
             </div>
           </div>
         </div>
@@ -369,12 +383,12 @@
             process was highly collaborative. They created matching layouts for our heavy cranes and trucks. The vinyl
             materials are top-tier and hold up to rough site conditions."</p>
           <div style="display: flex; align-items: center; gap: 1rem; margin-top: auto;">
-            <img src="https://ui-avatars.com/api/?name=Sarah+Jenkins&background=0D8ABC&color=fff&rounded=true"
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&h=100&fit=crop"
               alt="Sarah Jenkins" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">
             <div>
               <h4 style="font-size: 1rem; font-weight: 550;">Sarah Jenkins</h4>
-              <p style="font-size: 0.85rem; color: var(--text-muted); font-weight: 400;">Operations Lead, Jenkins
-                Construction Group</p>
+              <p style="font-size: 0.85rem; color: var(--text-muted); font-weight: 400; white-space: nowrap;">Operations
+                Lead</p>
             </div>
           </div>
         </div>
@@ -412,17 +426,16 @@
             owner-operator, my truck is my business card. Velocibrand created a custom design that looks absolutely
             stunning. The level of detail in the wrap cuts is flawless."</p>
           <div style="display: flex; align-items: center; gap: 1rem; margin-top: auto;">
-            <img src="https://ui-avatars.com/api/?name=Dave+Kaczmarek&background=0D8ABC&color=fff&rounded=true"
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop"
               alt="Dave Kaczmarek" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">
             <div>
               <h4 style="font-size: 1rem; font-weight: 550;">Dave Kaczmarek</h4>
-              <p style="font-size: 0.85rem; color: var(--text-muted); font-weight: 400;">Owner, DK Transport Services
-              </p>
+              <p style="font-size: 0.85rem; color: var(--text-muted); font-weight: 400; white-space: nowrap;">Owner, DK
+                Transport</p>
             </div>
           </div>
         </div>
       </div>
-    </div>
   </section>
 
   <!-- WHY VELOCIBRAND SECTION (Section 6) -->
@@ -452,7 +465,7 @@
             <div>
               <h4 style="font-weight: 560; font-size: 1.05rem; margin-bottom: 0.4rem;">PDAA & 3M Certified Team</h4>
               <p style="font-size: 0.9rem; color: var(--text-muted);">All installations are performed by our in-house
-                PDAA master-certified technicians — never outsourced contractors.</p>
+                PDAA master-certified technicians â€” never outsourced contractors.</p>
             </div>
           </div>
           <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
@@ -527,7 +540,17 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="logo">
-            <div class="logo-icon">V</div>
+            <div class="logo-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.4-1.7-1-2.2L18.3 9.4c-.4-.5-1-1-1.6-1.1L12 8c-3.1 0-6 1.4-7.8 3.7L3 13.5v3.5c0 .6.4 1 1 1h2" />
+                <circle cx="7" cy="17" r="2" />
+                <circle cx="17" cy="17" r="2" />
+                <path d="M9 17h6" />
+                <path d="M14 12h5" />
+              </svg>
+            </div>
             <div class="logo-text" style="color: #FFFFFF;">Velocibrand<span>.</span></div>
           </a>
           <p class="footer-desc">High-impact fleet graphics and vehicle wrap designs that transform transportation
@@ -568,7 +591,7 @@
         <div>
           <h4 class="footer-title">Company</h4>
           <ul class="footer-links">
-            <li><a href="about.html" class="footer-link">About Us</a></li>
+            <li><a href="about.html" class="footer-link">About</a></li>
             <li><a href="process.html" class="footer-link">Design Process</a></li>
             <li><a href="testimonials.html" class="footer-link">Testimonials</a></li>
             <li><a href="faq.html" class="footer-link">FAQs</a></li>
