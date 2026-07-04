@@ -61,8 +61,10 @@
         <a href="fleet-solutions.html" class="nav-link" id="nav-fleet">Fleet Solutions</a>
         <a href="process.html" class="nav-link" id="nav-process">Process</a>
         <a href="contact.html" class="nav-link active" id="nav-contact">Contact</a>
-        <a href="login.html" class="btn btn-primary mobile-only" style="width: 100%; margin-top: 1rem; justify-content: center;">Login</a>
-        <a href="signup.html" class="btn btn-primary mobile-only" style="width: 100%; margin-top: 1rem; justify-content: center;">Sign Up</a>
+        <a href="login.html" class="btn btn-primary mobile-only"
+          style="width: 100%; margin-top: 1rem; justify-content: center;">Login</a>
+        <a href="signup.html" class="btn btn-primary mobile-only"
+          style="width: 100%; margin-top: 1rem; justify-content: center;">Sign Up</a>
       </nav>
       <div class="header-actions">
         <!-- RTL Toggle -->
@@ -108,9 +110,13 @@
 
   <!-- INNER PAGE HERO -->
   <section class="section"
-    style="padding-top: 10rem; padding-bottom: 5rem; background: var(--primary); color: #FFFFFF; position: relative;">
+    style="padding-top: 10rem; padding-bottom: 5rem; background: var(--primary); color: #FFFFFF; position: relative; overflow: hidden;">
+    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 0;">
+      <img src="images/contact-banner.jpg" alt="Hero Background"
+        style="width: 100%; height: 100%; object-fit: cover; opacity: 0.25;">
+    </div>
     <div
-      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: var(--premium-gradient); opacity: 0.05;">
+      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: var(--premium-gradient); opacity: 0.8; z-index: 1;">
     </div>
     <div class="container" style="position: relative; z-index: 2; text-align: center;">
       <span class="badge"
@@ -265,6 +271,69 @@
     </div>
   </section>
 
+  <!-- FAQ SECTION -->
+  <section class="section" style="background: var(--bg-card); border-top: 1px solid var(--border-color);">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">FAQs</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-container">
+        <!-- FAQ Item 1 -->
+        <div class="faq-item active">
+          <button class="faq-question">
+            <span>What is the typical lifespan of a premium vehicle wrap?</span>
+            <div class="faq-toggle-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </div>
+          </button>
+          <div class="faq-answer">
+            <p>Under standard road operations and matching our care procedures, our premium cast vehicle wraps (using 3M
+              or Avery Dennison films) last between 5 to 7 years. Reflective chevron films and printed perforated
+              graphics have a standard lifecycle of 3 to 5 years.</p>
+          </div>
+        </div>
+        <!-- FAQ Item 2 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How long does the physical installation process take?</span>
+            <div class="faq-toggle-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </div>
+          </button>
+          <div class="faq-answer">
+            <p>Physical wrapping requires 2 to 4 days depending on vehicle size and contours. For instance, spot decals
+              can be applied in under a day, a standard cargo delivery van wrap takes 2 days, and large semi sleeper cab
+              graphics require 3 to 4 days including post-cure inspections.</p>
+          </div>
+        </div>
+        <!-- FAQ Item 3 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Will the wrapping process damage my vehicle's original paint?</span>
+            <div class="faq-toggle-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </div>
+          </button>
+          <div class="faq-answer">
+            <p>No. When applied onto healthy, cured OEM factory paint, premium cast vinyl wraps protect the underlying
+              paint coat from small gravel chips and UV fading. During removal, the wrap peels off cleanly without
+              leaving glue residue or lifting paint panels.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
@@ -272,12 +341,14 @@
         <div class="footer-brand">
           <a href="index.html" class="logo">
             <div class="logo-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.4-1.7-1-2.2L18.3 9.4c-.4-.5-1-1-1.6-1.1L12 8c-3.1 0-6 1.4-7.8 3.7L3 13.5v3.5c0 .6.4 1 1 1h2"/>
-                <circle cx="7" cy="17" r="2"/>
-                <circle cx="17" cy="17" r="2"/>
-                <path d="M9 17h6"/>
-                <path d="M14 12h5"/>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.4-1.7-1-2.2L18.3 9.4c-.4-.5-1-1-1.6-1.1L12 8c-3.1 0-6 1.4-7.8 3.7L3 13.5v3.5c0 .6.4 1 1 1h2" />
+                <circle cx="7" cy="17" r="2" />
+                <circle cx="17" cy="17" r="2" />
+                <path d="M9 17h6" />
+                <path d="M14 12h5" />
               </svg>
             </div>
             <div class="logo-text" style="color: #FFFFFF;">Velocibrand<span>.</span></div>
